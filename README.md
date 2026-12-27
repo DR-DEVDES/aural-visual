@@ -1,27 +1,27 @@
 # Aural Visual
 
-3D-Audio-Visualizer im Browser (Three.js, Web Audio API). Eine einzige HTML-Datei.
+3D audio visualizer in the browser (Three.js, Web Audio API). A single HTML file.
 
-## Start
-Die MP3 wie in den Einstellungen am Anfang des Skripts ablegen, dann über einen Webserver öffnen:
+## Getting Started
+Place your MP3 file as specified in the settings at the beginning of the script, then launch a web server:
 
-    python3 -m http.server
+python3 -m http.server
 
-Danach http://localhost:8000 aufrufen.
+Then, open http://localhost:8000 in your browser.
 
-## Tasten
-| Taste | Funktion |
+## Controls
+| Key | Function |
 |---|---|
-| Leertaste | Play / Pause |
-| Pfeile links / rechts | 5 Sekunden springen |
-| 1–9, 0 | Modus wählen |
-| R | neue Optik |
-| T / X | Text an/aus / nächster Text |
-| C | Uhr |
-| F | Vollbild |
+| Spacebar | Play / Pause |
+| Left / Right Arrows | Seek 5 seconds |
+| 1–9, 0 | Select mode |
+| R | New visual style |
+| T / X | Toggle text / Next text |
+| C | Clock |
+| F | Fullscreen |
 
-## Modi
-1 Tunnel · 2 Terrain · 3 Galaxy · 4 Orb · 5 Laser · 6 City · 7 Warp · 8 Welle · 9 Sternenfeld · 0 Landschaft
+## Modes
+1 Tunnel · 2 Terrain · 3 Galaxy · 4 Orb · 5 Laser · 6 City · 7 Warp · 8 Wave · 9 Starfield · 0 Landscape
 
 ## Credits
-Ideen für Sternenfeld und Landschaft: Niklas Knaack (codepen.io/NiklasKnaack). Eigene Umsetzung.
+Concepts for "Starfield" and "Landscape" by Niklas Knaack (codepen.io/NiklasKnaack). Implemented independently.
