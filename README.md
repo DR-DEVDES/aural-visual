@@ -2,6 +2,8 @@
 
 3D audio visualizer in the browser (Three.js, Web Audio API). A single HTML file.
 
+[`>>> PLAY DEMO`](https://dr-devdes.github.io/aural-visual/)
+
 ## Getting Started
 Place your MP3 file as specified in the settings at the beginning of the script, then launch a web server:
 
