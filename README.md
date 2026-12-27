@@ -26,4 +26,4 @@ Then, open http://localhost:8000 in your browser.
 1 Tunnel · 2 Terrain · 3 Galaxy · 4 Orb · 5 Laser · 6 City · 7 Warp · 8 Wave · 9 Starfield · 0 Landscape
 
 ## Credits
-Concepts for "Starfield" and "Landscape" by Niklas Knaack (codepen.io/NiklasKnaack). Implemented independently.
+Concepts for "Starfield" and "Landscape" by Niklas Knaack [`>>> CodePen Niklas Knaack`](https://codepen.io/NiklasKnaack/). Implemented independently.
